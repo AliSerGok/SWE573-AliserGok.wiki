@@ -1,3 +1,12 @@
+# **Glossary**
+
+**Moderator**: A user with elevated privileges, responsible for managing and overseeing the group or community.
+
+**Notification**: Notifications are instant system messages that keep users informed about relevant activities, such as new posts or interactions within the community.
+
+**Post Template**: Post templates provide users with predefined formats, streamlining the content creation process by offering structured layouts for consistent and efficient post generation.
+
+
 ## **Community creation and moderation**
 
 R-1.	WHEN a user decides to create a group, the system shall allow the creator to specify a group name, provide a description, upload a group photo, and determine the visibility settings for the group.
