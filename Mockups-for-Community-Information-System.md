@@ -1,16 +1,44 @@
+![user login page](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/1f282dc4-6f14-4f14-b97b-267ecc5018fb)
 
-![user_login-page rp](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/665b949a-e4ae-4e06-904f-28fb262b87aa)
-![homepage view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/3e219f82-824a-44a9-b104-db4e02a474f0)
-![Create-user-profile](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/9410be4c-026c-45ce-843d-9fc541d559a6)
-![edit-user-profile](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/4da2ab5d-1211-4009-9029-5780e0317f3f)
-![create-group-page](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/dc7477fd-406f-45f3-ba59-32208c656f8b)
-![moderator edit page](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/37bdb358-06a7-43cb-a99f-025839e0f07f)
-![moderator group page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/ba637de6-ba0b-40cc-83d2-25e23b0fd96d)
-![owner edit group](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/dd1498e4-3466-452f-a193-3ea578674ee2)
-![Moderator members Page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/2fa78729-eb00-49fc-a0ac-71ff5a6b5e1b)
-![Moderator Invite User Page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/f1605647-edf0-4453-bd13-cd577589d24c)
-![User Friends Page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/5398a768-1a4f-42d7-89b0-e677a661c567)
-![user-own-profile](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/889af3bc-6b98-4c45-b8f7-c6c263525968)
-![user other profile page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/d995f29e-9d94-4f2c-a382-eeb6dd8f674a)
-![user group page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/d75ff41d-d7ea-4385-b8e1-503d6e2ed932)
-![user search page](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/fd3183de-f44c-4372-919d-3909b0eaeebe)
+
+![Home page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/b10e5a66-78f7-4106-a626-ca81cf8aa6cf)
+
+
+![user own profile page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/787e9b74-d7be-4f18-81fe-673fd0064bc8)
+
+
+![Create User Profile](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/26b6bdaf-46fe-4461-9144-ced8c02ae352)
+
+
+![edit User profile](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/9dfdbe02-32bb-403d-9eb8-0231ff92b019)
+
+
+![user other profile page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/3b28564a-0033-49ba-92ce-a9d31c23dcb8)
+
+
+![Group Page view (Moderator)](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/de973f03-2dca-40ba-9d6d-7c074f8d9f53)
+
+
+![Create group page](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/c158b97b-5833-475f-887a-0a28ff61338c)
+
+
+![Moderator Edit Group Page](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/4c5d1474-36a0-4adb-831e-3f79cb4fa33e)
+
+
+![Moderator Invite User page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/eeb231ef-3d93-4f16-bb94-bb0c61a1545f)
+
+
+![Moderator members page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/a9ff07fd-0db6-4943-9652-3597cf05d385)
+
+
+![user friend page view](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/bb5287eb-5f4e-43a3-b1ee-2964c5ee8c8f)
+
+
+![Create post template](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/5383dc5c-bcae-4aee-a5e7-9b84b76ae93f)
+
+
+![user search page](https://github.com/AliSerGok/SWE573-AliserGok/assets/98125147/a84305ab-45cf-4998-85b5-17c5d39e1c71)
+
+
+
+
